@@ -3,21 +3,30 @@ pipeline {
 
     stages {
 
-        stage('Build') {
+        stage('Checkout') {
             steps {
-                echo 'Preparing Python application'
+                echo 'Downloading source code'
             }
         }
 
-        stage('Test') {
+        stage('Install Dependencies') {
             steps {
-                echo 'Application test stage'
+                sh '''
+                    python3 -m venv .venv
+                    .venv/bin/pip install -r requirements.txt
+                '''
+            }
+        }
+
+        stage('Run Tests') {
+            steps {
+                sh '.venv/bin/pytest -v'
             }
         }
 
         stage('Complete') {
             steps {
-                echo 'CI/CD pipeline completed'
+                echo 'All tests completed successfully'
             }
         }
     }
