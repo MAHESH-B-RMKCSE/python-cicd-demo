@@ -1,0 +1,22 @@
+Jenkins Commands
+
+# Check running containers
+docker ps
+
+# Stop Jenkins
+docker stop jenkins
+
+# Start Jenkins
+docker start jenkins
+
+# Restart Jenkins
+docker restart jenkins
+
+# View Jenkins logs
+docker logs jenkins
+
+# Access Jenkins container terminal
+docker exec -it jenkins bash
+
+To remove Jenkins later, you can use:
+docker rm -f jenkins
