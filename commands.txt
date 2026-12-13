@@ -20,3 +20,17 @@ docker exec -it jenkins bash
 
 To remove Jenkins later, you can use:
 docker rm -f jenkins
+
+
+14. Important Docker commands – Revision
+Command	Meaning
+docker build	Build an image
+docker images	List images
+docker run	Create and start container
+docker ps	List running containers
+docker ps -a	List all containers
+docker stop	Stop a container
+docker start	Start an existing container
+docker logs	View container logs
+docker rm	Remove container
+docker rmi	Remove image

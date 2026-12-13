@@ -2,7 +2,7 @@ from app import add, subtract, multiply
 
 
 def test_add():
-    assert add(10, 20) == 30
+    assert add(10, 20) == 50
 
 
 def test_subtract():
